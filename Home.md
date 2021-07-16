@@ -1,6 +1,6 @@
 Welcome to my World!
 
-I am Mursal and I build websites on Brackets.IDE and then Import here in Github.io
+Hi I am Mursal and I build websites on Brackets.IDE and then Import here in Github.io
 
 Here are the steps I follow
 
