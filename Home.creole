@@ -7,16 +7,73 @@ Here are the steps I follow
 * I create a new project in Brackets.IDE
 * Then I save it as index.html (HTML)
 * Then I also add style.css (CSS)
-* I mostly don't add main.js (JavaScript)
+* I mostly don't add main.js (JavaScript (JS)
 * The I do the code work 
 * The I download it
 * Then I import it in Github.io
 
 Here is the link of one of my websites [Greg Heffley Image Collection](https://mursal17.github.io/testo/)
 
-And that is how I create a website in Github.io     
+And that is how I create a website in Github.io    
+ 
+Here is the HTML of my website- " Square Calculator "
 
-{{{<p> hello </p>}}}
+{{{<html>
+  <head>
+    <title>Farming Claculator</title>
+  </head>
+  <body>
+    <p id="p1">Farming Calculator</p>
+    <div> Enter length of one side of the farm
+      <input type="number" id="input1"> 
+    </div>
+    <div> Perimeter Of The farm
+ <p id="perimeter" class="label">0</p> </div>
+    <div> Area of the farm
+    <p id="area" class="label">0</p>
+    <button id="button" onclick="check()"> Check </button>
+  </body>
+</html>}}}
+
+CSS 
+{{{body{
+    text-align: center;
+  background-color: #51ad5e;
+}
+#p1 {
+  font-size: 55px;
+  font-weight: bold
+}
+
+#input1 {
+  font-size: 25px;
+  width: 555px
+}
+.label {
+  font-size: 20px
+}
+#button {
+  border-color: #805252;
+  font-size:20px;
+  background-color: #00ccff;
+  border-width: 9px
+  
+}}}}
+JS
+{{{function check() {
+  var perimeter = 
+  Number(document.getElementById("input1").value)
+ *4 ;
+  var area = Number(document.getElementById("input1").value)
+ * Number(document.getElementById("input1").value) ;
+      
+ document.getElementById("perimeter").innerHTML= perimeter ;
+  document.getElementById("area").innerHTML= area ;
+}}}}
+
+
+
+
 
  
 
