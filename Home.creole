@@ -21,6 +21,10 @@ Here is the HTML of my website- " Square Calculator "
 {{{<html>
   <head>
     <title>Farming Claculator</title>
+<link rel="stylesheet" href="style.css" > 
+
+Challenge: You have to figure out how to link main.js
+
   </head>
   <body>
     <p id="p1">Farming Calculator</p>
