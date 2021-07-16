@@ -59,13 +59,15 @@ CSS
   border-width: 9px
   
 }}}}
+
 JS
+
 {{{function check() {
   var perimeter = 
   Number(document.getElementById("input1").value)
- *4 ;
+ x4 ;
   var area = Number(document.getElementById("input1").value)
- * Number(document.getElementById("input1").value) ;
+ x Number(document.getElementById("input1").value) ;
       
  document.getElementById("perimeter").innerHTML= perimeter ;
   document.getElementById("area").innerHTML= area ;
