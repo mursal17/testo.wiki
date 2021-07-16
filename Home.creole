@@ -12,7 +12,7 @@ Here are the steps I follow
 * The I download it
 * Then I import it in Github.io
 
-Here is the link of one of my websites [Greg Heffley Image Collection](https://mursal17.github.io/testo/)
+Here is the link of one of my websites [[https://mursal17.github.io/testo/|Greg Heffley Image Collection]]
 
 And that is how I create a website in Github.io    
  
